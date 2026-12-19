@@ -1,0 +1,19 @@
+# stable-property-ab-test-python
+
+> Stable property-management A/B assignment with typed Python request models and reminders.
+
+## What this repository proves
+
+User outcome: A typed property request workflow with a stable tenant experiment assignment.
+Use case: property-ab-testing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `test_maintenance_requests.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
